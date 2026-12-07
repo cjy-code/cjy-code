@@ -2,46 +2,47 @@
 
 # 안녕하세요, 백엔드 개발자 최진영입니다 👋
 
-**낯선 도메인도 빠르게 파악하고, 느린 시스템을 빠르게 만드는 5년차 Java 백엔드 개발자**
+**사용자가 체감하는 속도와 안정성을 만드는 Java 백엔드 개발자**
 
-공공 · 금융 · 커머스 등 13개 프로젝트에서 Spring 기반 백엔드를 개발하고 운영해 왔습니다.
+커머스 · 대국민 서비스를 개발·운영하며 쌓은 5년의 경험으로,<br/>
+직접 서비스를 만들고 개선하는 일을 좋아합니다.
 
-<a href="https://mini-hawthorn-6e0.notion.site/DailyDevInsight-RSS-AI-3b8806eb2ec081d6be8fd464578b8f4e"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=notion&logoColor=white" /></a> <a href="mailto:여기에-이메일"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" /></a>
+<a href="https://mini-hawthorn-6e0.notion.site/DailyDevInsight-RSS-AI-3b8806eb2ec081d6be8fd464578b8f4e"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=notion&logoColor=white" /></a> <a href="mailto:ggozxc@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" /></a>
 
 </div>
 
 ---
 
-### 💪 Strengths
+### 💪 What I Do Well
 
-**⚡ 성능 개선 — 숫자로 증명합니다**
-- 조달 시스템 외부 연계 수집 모듈을 **멀티스레드 구조로 재설계 → 색인 시간 3일 → 1시간 이내**
-- 자격 심사 시스템의 대량 데이터 조회 지연을 **SQL 구조 개선·튜닝**으로 해결
+**⚡ 느린 걸 빠르게**
+- 외부 데이터 수집 파이프라인을 **멀티스레드 구조로 재설계 → 처리 시간 3일 → 1시간 이내**, 사용자에게 최신 데이터를 더 빨리 제공
+- 대량 데이터 조회 지연을 **SQL 구조 개선·튜닝**으로 해결
 
-**🧩 구조 개선 — 유지보수하기 좋은 코드를 만듭니다**
-- 페이지마다 제각각이던 기간 설정·목록·상세 조회 로직을 **공통 컴포넌트로 통합**해 수정 범위와 롤백을 줄임
-- DB 기반 검색을 **REST API 연동 구조로 전환**해 성능과 확장성 개선
+**🛒 커머스 서비스 경험**
+- 커머스 플랫폼의 **상품·이벤트·기획전 통합 검색** 개발
+- 정렬·필터, **인기검색어·연관검색어·추천** 등 사용자 탐색 경험을 높이는 기능 구현
 
-**🛡 운영 안정화 — 오픈 이후까지 책임집니다**
-- 폐쇄망 운영 환경에서 장애·문의 대응, **JDK 보안 취약점 패치**와 빌드 환경(Node 12 → 16) 업그레이드 반영
-- 챗봇 질의 **개인정보 마스킹** 연동, 오픈소스 취약점 분석 및 조치 계획 수립
-- Linux 서버 배포·로그 분석·장애 원인 추적
+**🧩 오래 쓸 수 있는 코드**
+- 페이지마다 제각각이던 공통 로직을 **컴포넌트로 통합**해 수정 범위와 롤백을 줄임
+- DB 직접 조회 구조를 **REST API 연동 구조로 전환**해 성능과 확장성 개선
 
-**🔄 적응력 — 도메인이 바뀌어도 빠르게 성과를 냅니다**
-- 대국민 서비스(국립국어원), 공공 조달, 카드사 상담 시스템, 커머스 플랫폼까지 업무 규칙과 데이터 구조를 빠르게 익혀 구현
+**🛡 오픈 이후까지 책임지는 운영**
+- 서비스 오픈 후 장애 대응, **JDK 보안 취약점 패치**, 빌드 환경 업그레이드 운영 반영
+- 챗봇 질의 **개인정보 마스킹** 연동, Linux 서버 로그 분석·장애 원인 추적
 
 ---
 
 ### 🛠 Tech Stack
 
 **Backend**<br/>
-<img src="https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20MVC-6DB33F?style=flat&logo=spring&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=springsecurity&logoColor=white" /> <img src="https://img.shields.io/badge/MyBatis-DC382D?style=flat" /> <img src="https://img.shields.io/badge/JPA-59666C?style=flat&logo=hibernate&logoColor=white" /> <img src="https://img.shields.io/badge/QueryDSL-2C3E50?style=flat" /> <img src="https://img.shields.io/badge/eGovFrame-005BAC?style=flat" />
+<img src="https://img.shields.io/badge/Java-000000?style=flat&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white" /> <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&logo=springsecurity&logoColor=white" /> <img src="https://img.shields.io/badge/JPA-59666C?style=flat&logo=hibernate&logoColor=white" /> <img src="https://img.shields.io/badge/QueryDSL-2C3E50?style=flat" /> <img src="https://img.shields.io/badge/MyBatis-DC382D?style=flat" />
 
-**Database**<br/>
+**Data**<br/>
 <img src="https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" />
 
 **Infra & Tools**<br/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=000" /> <img src="https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=flat&logo=apachetomcat&logoColor=000" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=000" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
 
 **Certificates** · 정보처리기사 · SQLD
 
@@ -49,17 +50,20 @@
 
 ### 📌 Projects
 
-#### 📰 [Daily Dev Insight](https://github.com/cjy-code/Daily-Dev-Insight) — RSS 기반 AI 개발 인사이트 서비스
-> 개발 뉴스를 RSS로 자동 수집하고, OpenAI API로 "오늘의 개발 트렌드"와 일일 학습 콘텐츠를 생성해 사용자 화면과 관리자 CMS로 제공
+#### 📰 [Daily Dev Insight](https://github.com/cjy-code/Daily-Dev-Insight) — 기획부터 운영 설계까지 혼자 만든 AI 개발 인사이트 서비스
+> 개발 뉴스를 RSS로 자동 수집하고, OpenAI API로 "오늘의 개발 트렌드"와 일일 학습 콘텐츠를 생성해 제공하는 서비스
 
 `Java 21` `Spring Boot 3.2` `Spring Security` `Spring Data JPA` `Oracle` `Redis` `OpenAI API` `Docker`
 
-**구조** · RSS 수집(jsoup) → Oracle 저장 → AI 트렌드 요약 → 일일 지식 프롬프트에 자동 연동
+**사용자 기능** · 키워드·기간 검색, 좋아요·북마크, 댓글·대댓글, 마이페이지<br/>
+**운영 기능** · 관리자 대시보드, 크롤링 스케줄·이력, 프롬프트 템플릿 관리, 통계
 
-**고민하고 개선한 것**
-- 🔐 **보안** — 크롤링 경로 **SSRF/XXE 방어**, 비밀번호 **NoOp → BCrypt 마이그레이션**, 사용자/관리자 **보안 체인 분리**
-- 🔁 **트랜잭션 설계** — 크롤링의 **DB 트랜잭션과 외부 I/O를 분리**하고 스케줄러 무한 재시도 버그 수정
-- 🚀 **성능** — 사용자 조회에 **Redis 캐시** 적용, 페이지네이션·통계 캐시·**댓글 조회 인덱스** 개선
-- 📝 **한계를 기록** — 다중 인스턴스 중복 방지, LLM 타임아웃·재시도 등 남은 과제를 문서로 관리
+**서비스를 만들며 고민한 것**
+- 🔁 **DB 커넥션 보호** — 외부 RSS 요청이 트랜잭션 안에서 실행돼 커넥션을 오래 점유하던 구조를 **외부 I/O와 저장 트랜잭션으로 분리**
+- 💸 **장애 시 비용 폭주 방지** — AI 예약 생성 실패 시 매분 재시도되며 OpenAI 호출이 반복되던 문제를 **다음 예약 시점까지 대기**하도록 수정
+- 🔐 **크롤러 보안** — 내부망 IP 차단, 리다이렉트마다 재검증, DOCTYPE·외부 엔티티 차단으로 **SSRF/XXE 방어**
+- 👀 **권한 설계** — 데모 방문자용 열람 전용 **ADMIN_VIEWER** 권한을 추가하고, 화면이 아닌 **Spring Security 서버 단에서 차단** + 권한별 테스트로 검증
+- 🚀 **캐시 전략** — 피드·인기글·통계에 **데이터 성격별 TTL(90초~20분)** Redis 캐시, 콘텐츠 변경 시 무효화
+- ✅ **운영 흐름** — AI 생성 결과를 바로 게시하지 않고 **관리자 검토 후 저장**하도록 CMS 설계
 
 📎 [문제 해결 사례](https://github.com/cjy-code/Daily-Dev-Insight/blob/main/docs/portfolio/problem-solving.md) · [아키텍처·ERD](https://github.com/cjy-code/Daily-Dev-Insight/blob/main/docs/portfolio/architecture.md) · [시연 화면](https://github.com/cjy-code/Daily-Dev-Insight/blob/main/docs/portfolio/demo.md)
