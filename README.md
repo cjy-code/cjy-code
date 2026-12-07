@@ -6,7 +6,7 @@
 
 공공 · 금융 · 커머스 등 13개 프로젝트에서 Spring 기반 백엔드를 개발하고 운영해 왔습니다.
 
-<a href="https://여기에-노션-포트폴리오-주소"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=notion&logoColor=white" /></a> <a href="mailto:여기에-이메일"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" /></a>
+<a href="https://mini-hawthorn-6e0.notion.site/DailyDevInsight-RSS-AI-3b8806eb2ec081d6be8fd464578b8f4e"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=notion&logoColor=white" /></a> <a href="mailto:여기에-이메일"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" /></a>
 
 </div>
 
